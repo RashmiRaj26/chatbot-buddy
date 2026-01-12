@@ -1,0 +1,43 @@
+/* Full page background */
+.app-root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Gradient background (same as Tailwind) */
+  background: linear-gradient(
+    135deg,
+    #ecfeff,   /* cyan-50 */
+    #eff6ff,   /* blue-50 */
+    #eef2ff    /* indigo-100 */
+  );
+}
+
+/* Login card */
+.login-card {
+  background: #ffffff;
+  width: 360px;
+  padding: 24px;
+  border-radius: 16px;
+
+  /* Shadow similar to shadow-2xl */
+  box-shadow:
+    0 25px 50px rgba(0, 0, 0, 0.25);
+
+  text-align: center;
+}
+
+/* Title */
+.login-title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+/* Subtitle */
+.login-subtitle {
+  font-size: 14px;
+  color: #6b7280; /* gray-500 */
+  margin-bottom: 16px;
+}

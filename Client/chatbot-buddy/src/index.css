@@ -1,0 +1,99 @@
+/* ========== GLOBAL RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ========== CHAT CONTAINER ========== */
+.chat-box {
+  position: fixed;
+  bottom: 90px;
+  right: 24px;
+
+  width: 360px;
+  height: 520px;
+
+  background-color: #ffffff;
+  border-radius: 18px;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ========== MESSAGES AREA ========== */
+.messages {
+  flex: 1;
+  padding: 14px;
+  overflow-y: auto;
+  background-color: #f8fafc;
+}
+
+/* ========== MESSAGE BUBBLES ========== */
+.msg {
+  max-width: 75%;
+  padding: 10px 14px;
+  margin-bottom: 10px;
+
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+  word-wrap: break-word;
+}
+
+/* User message (right) */
+.msg.user {
+  margin-left: auto;
+  background-color: #dcfce7;
+  color: #065f46;
+}
+
+/* Bot message (left) */
+.msg.bot {
+  margin-right: auto;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #111827;
+}
+
+/* ========== INPUT AREA ========== */
+.input-area {
+  display: flex;
+  gap: 8px;
+
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+/* Input box */
+.input-area input {
+  flex: 1;
+  padding: 10px 12px;
+
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Send button */
+.input-area button {
+  padding: 10px 16px;
+
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  font-size: 14px;
+}
+
+/* Hover effect */
+.input-area button:hover {
+  opacity: 0.9;
+}
